@@ -1,0 +1,145 @@
+{
+  "common": {
+    "loading": "Wird geladen...",
+    "error": "Fehler",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "confirm": "Bestätigen",
+    "close": "Schließen",
+    "search": "Suchen",
+    "send": "Senden",
+    "back": "Zurück",
+    "next": "Weiter",
+    "done": "Fertig",
+    "yes": "Ja",
+    "no": "Nein",
+    "ok": "OK"
+  },
+  "auth": {
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "register": "Registrieren",
+    "username": "Benutzername",
+    "password": "Passwort",
+    "confirmPassword": "Passwort bestätigen",
+    "email": "E-Mail",
+    "phone": "Telefonnummer",
+    "forgotPassword": "Passwort vergessen?",
+    "loginError": "Ungültiger Benutzername oder Passwort",
+    "usernameTaken": "Dieser Benutzername ist bereits vergeben",
+    "loginButton": "Anmelden",
+    "registerButton": "Konto erstellen",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto?"
+  },
+  "sidebar": {
+    "chats": "Chats",
+    "newChat": "Neuer Chat",
+    "newGroup": "Neue Gruppe",
+    "search": "Chats durchsuchen",
+    "noChats": "Noch keine Chats",
+    "startConversation": "Starte eine Unterhaltung.",
+    "typing": "schreibt..."
+  },
+  "chat": {
+    "typeMessage": "Nachricht eingeben",
+    "online": "Online",
+    "offline": "Offline",
+    "lastSeen": "Zuletzt gesehen",
+    "members": "Mitglieder",
+    "member": "Mitglied",
+    "tapForInfo": "Für Info tippen",
+    "voiceMessage": "Sprachnachricht",
+    "photo": "Foto",
+    "video": "Video",
+    "document": "Dokument",
+    "file": "Datei"
+  },
+  "chatHeader": {
+    "voiceCall": "Sprachanruf",
+    "videoCall": "Videoanruf",
+    "chatInfo": "Chat-Info",
+    "searchInChat": "Im Chat suchen",
+    "archiveChat": "Chat archivieren",
+    "blockUser": "Benutzer blockieren",
+    "leaveChat": "Chat verlassen",
+    "archiving": "Archivieren...",
+    "blocking": "Blockieren...",
+    "leaving": "Verlassen..."
+  },
+  "createChat": {
+    "title": "Neuer Chat",
+    "groupTitle": "Neue Gruppe",
+    "enterUsername": "Benutzername eingeben",
+    "groupName": "Gruppenname",
+    "addMembers": "Mitglieder hinzufügen",
+    "create": "Erstellen",
+    "userNotFound": "Benutzer nicht gefunden. Dieser Benutzer existiert nicht.",
+    "existingChat": "Du hast bereits einen Chat mit diesem Benutzer."
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "account": "Konto",
+    "profile": "Profil",
+    "language": "Sprache",
+    "notifications": "Benachrichtigungen",
+    "privacy": "Datenschutz",
+    "help": "Hilfe",
+    "about": "Über",
+    "devices": "Geräte",
+    "general": "Allgemein",
+    "appearance": "Erscheinung"
+  },
+  "profile": {
+    "displayName": "Anzeigename",
+    "bio": "Über mich",
+    "changePhoto": "Foto ändern",
+    "removePhoto": "Foto entfernen"
+  },
+  "language": {
+    "title": "Sprache",
+    "description": "Wähle deine bevorzugte Sprache",
+    "english": "Englisch",
+    "russian": "Russisch",
+    "german": "Deutsch"
+  },
+  "calls": {
+    "voiceCall": "Sprachanruf",
+    "videoCall": "Videoanruf",
+    "calling": "Anrufen...",
+    "ringing": "Klingeln...",
+    "incomingCall": "Eingehender Anruf",
+    "accept": "Annehmen",
+    "decline": "Ablehnen",
+    "hangUp": "Auflegen",
+    "mute": "Stumm",
+    "unmute": "Ton an",
+    "cameraOn": "Kamera an",
+    "cameraOff": "Kamera aus",
+    "callEnded": "Anruf beendet",
+    "noAnswer": "Keine Antwort",
+    "busy": "Besetzt"
+  },
+  "notifications": {
+    "newMessage": "Neue Nachricht",
+    "missedCall": "Verpasster Anruf"
+  },
+  "errors": {
+    "networkError": "Netzwerkfehler. Bitte überprüfe deine Verbindung.",
+    "serverError": "Serverfehler. Bitte versuche es später erneut.",
+    "unknownError": "Ein unbekannter Fehler ist aufgetreten."
+  },
+  "time": {
+    "today": "Heute",
+    "yesterday": "Gestern",
+    "justNow": "Gerade eben",
+    "minutesAgo": "vor {{count}} Min.",
+    "hoursAgo": "vor {{count}} Std."
+  },
+  "Organisms": {
+    "RoomCommon": {
+      "changed_room_name": " hat den Raumnamen geändert"
+    }
+  }
+}

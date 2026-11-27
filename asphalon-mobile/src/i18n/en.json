@@ -1,0 +1,115 @@
+{
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "ok": "OK",
+    "error": "Error",
+    "loading": "Loading…",
+    "logout": "Log Out",
+    "back": "Back"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "serverUrl": "Server URL",
+    "loginButton": "Login",
+    "registerButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginFailed": "Login Failed",
+    "registerFailed": "Registration Failed",
+    "passwordMismatch": "Passwords do not match",
+    "language": "Language"
+  },
+  "chats": {
+    "title": "Chats",
+    "newGroup": "New Group",
+    "noChats": "No chats yet",
+    "typeMessage": "Message",
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "contacts": {
+    "title": "Contacts",
+    "search": "Search contacts"
+  },
+  "calls": {
+    "title": "Calls",
+    "voice": "Voice Call",
+    "video": "Video Call",
+    "incoming": "Incoming Call",
+    "decline": "Decline",
+    "answer": "Answer",
+    "endCall": "End Call",
+    "calling": "Calling…",
+    "callFailed": "Call Failed",
+    "noCalls": "No calls yet"
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "storageData": "Storage and Data",
+    "help": "Help",
+    "about": "About",
+    "adminPanel": "Admin Panel",
+    "inviteFriends": "Invite Friends",
+    "inviteSubtitle": "Get 50% off your first premium month",
+    "version": "Asphalon v1.0.0",
+    "logoutConfirm": "Are you sure you want to logout?",
+    "addPhone": "Add phone number",
+    "phoneTitle": "Phone Number",
+    "phoneHint": "International format, e.g. +391234567890. Leave blank to remove.",
+    "phoneError": "Could not update phone number.",
+    "themes": "Themes"
+  },
+  "browser": {
+    "searchPlaceholder": "Search or enter URL",
+    "protected": "Protected · Asphalon"
+  },
+  "chatInfo": {
+    "members": "Members",
+    "you": "You",
+    "leave": "Leave Group",
+    "leaveConfirm": "Are you sure you want to leave this group?",
+    "leaveButton": "Leave"
+  },
+  "newGroup": {
+    "title": "New Group",
+    "namePlaceholder": "Group name",
+    "addMembers": "Add members",
+    "search": "Search users",
+    "create": "Create",
+    "creating": "Creating…"
+  },
+  "media": {
+    "saveToPhotos": "Save to Photos",
+    "saveToFiles": "Save to Files",
+    "saved": "Saved",
+    "saveError": "Could not save",
+    "permissionDenied": "Photo library permission denied. Please allow access in Settings."
+  },
+  "premium": {
+    "title": "Asphalon Premium",
+    "requires": "requires Premium",
+    "getPremium": "Get Premium",
+    "maybeLater": "Maybe later",
+    "perMonth": "/month",
+    "russiaPrice": "· 100 ₽/month for Russia",
+    "fileTransfers": "File transfers",
+    "browser": "Private browser",
+    "disappearing": "Disappearing messages",
+    "customThemes": "Custom themes",
+    "comingSoon": "Coming soon",
+    "free50mb": "Up to 50 MB",
+    "premium2gb": "Up to 2 GB",
+    "free500mb": "500 MB/mo",
+    "unlimitedBrowser": "Unlimited",
+    "oneDevice": "1 device",
+    "allDevices": "All devices"
+  }
+}

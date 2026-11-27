@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+Pods/
+DerivedData/
+xcuserdata/
+__pycache__/
+.venv/
+*.log
+.DS_Store
+.env
+!.env.example
+GoogleService-Info.plist
+server/synapse/
+asphalon-server/telegram_import/sessions/
+asphalon-server/telegram_import/media/

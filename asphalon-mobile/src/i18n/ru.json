@@ -1,0 +1,115 @@
+{
+  "common": {
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "ok": "ОК",
+    "error": "Ошибка",
+    "loading": "Загрузка…",
+    "logout": "Выйти",
+    "back": "Назад"
+  },
+  "auth": {
+    "login": "Вход",
+    "register": "Регистрация",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "serverUrl": "Адрес сервера",
+    "loginButton": "Войти",
+    "registerButton": "Создать аккаунт",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "loginFailed": "Ошибка входа",
+    "registerFailed": "Ошибка регистрации",
+    "passwordMismatch": "Пароли не совпадают",
+    "language": "Язык"
+  },
+  "chats": {
+    "title": "Чаты",
+    "newGroup": "Новая группа",
+    "noChats": "Нет чатов",
+    "typeMessage": "Сообщение",
+    "today": "Сегодня",
+    "yesterday": "Вчера"
+  },
+  "contacts": {
+    "title": "Контакты",
+    "search": "Поиск контактов"
+  },
+  "calls": {
+    "title": "Звонки",
+    "voice": "Голосовой звонок",
+    "video": "Видеозвонок",
+    "incoming": "Входящий звонок",
+    "decline": "Отклонить",
+    "answer": "Ответить",
+    "endCall": "Завершить",
+    "calling": "Звоним…",
+    "callFailed": "Ошибка звонка",
+    "noCalls": "Нет звонков"
+  },
+  "settings": {
+    "title": "Настройки",
+    "account": "Аккаунт",
+    "notifications": "Уведомления",
+    "privacy": "Конфиденциальность",
+    "storageData": "Хранилище и данные",
+    "help": "Помощь",
+    "about": "О приложении",
+    "adminPanel": "Панель администратора",
+    "inviteFriends": "Пригласить друзей",
+    "inviteSubtitle": "Получите скидку 50% на первый месяц Premium",
+    "version": "Asphalon v1.0.0",
+    "logoutConfirm": "Вы уверены, что хотите выйти?",
+    "addPhone": "Добавить номер телефона",
+    "phoneTitle": "Номер телефона",
+    "phoneHint": "Международный формат, напр. +79001234567. Оставьте пустым для удаления.",
+    "phoneError": "Не удалось обновить номер телефона.",
+    "themes": "Темы"
+  },
+  "browser": {
+    "searchPlaceholder": "Поиск или адрес сайта",
+    "protected": "Защищено · Asphalon"
+  },
+  "chatInfo": {
+    "members": "Участники",
+    "you": "Вы",
+    "leave": "Покинуть группу",
+    "leaveConfirm": "Вы уверены, что хотите покинуть группу?",
+    "leaveButton": "Покинуть"
+  },
+  "newGroup": {
+    "title": "Новая группа",
+    "namePlaceholder": "Название группы",
+    "addMembers": "Добавить участников",
+    "search": "Поиск пользователей",
+    "create": "Создать",
+    "creating": "Создание…"
+  },
+  "media": {
+    "saveToPhotos": "Сохранить в Фото",
+    "saveToFiles": "Сохранить в Файлы",
+    "saved": "Сохранено",
+    "saveError": "Не удалось сохранить",
+    "permissionDenied": "Доступ к фотографиям запрещён. Разрешите доступ в Настройках."
+  },
+  "premium": {
+    "title": "Asphalon Премиум",
+    "requires": "требует Премиум",
+    "getPremium": "Получить Премиум",
+    "maybeLater": "Позже",
+    "perMonth": "/мес",
+    "russiaPrice": "· 100 ₽/месяц",
+    "fileTransfers": "Передача файлов",
+    "browser": "Приватный браузер",
+    "disappearing": "Исчезающие сообщения",
+    "customThemes": "Пользовательские темы",
+    "comingSoon": "Скоро",
+    "free50mb": "До 50 МБ",
+    "premium2gb": "До 2 ГБ",
+    "free500mb": "500 МБ/мес",
+    "unlimitedBrowser": "Без лимита",
+    "oneDevice": "1 устройство",
+    "allDevices": "Все устройства"
+  }
+}

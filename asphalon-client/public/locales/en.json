@@ -1,0 +1,145 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "close": "Close",
+    "search": "Search",
+    "send": "Send",
+    "back": "Back",
+    "next": "Next",
+    "done": "Done",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK"
+  },
+  "auth": {
+    "login": "Log in",
+    "logout": "Log out",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "email": "Email",
+    "phone": "Phone Number",
+    "forgotPassword": "Forgot Password?",
+    "loginError": "Invalid Username or Password",
+    "usernameTaken": "This username is already taken",
+    "loginButton": "Log in",
+    "registerButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "sidebar": {
+    "chats": "Chats",
+    "newChat": "New chat",
+    "newGroup": "New group",
+    "search": "Search chats",
+    "noChats": "No chats yet",
+    "startConversation": "Start a conversation to get going.",
+    "typing": "typing..."
+  },
+  "chat": {
+    "typeMessage": "Type a message",
+    "online": "Online",
+    "offline": "Offline",
+    "lastSeen": "Last seen",
+    "members": "members",
+    "member": "member",
+    "tapForInfo": "Tap for info",
+    "voiceMessage": "Voice message",
+    "photo": "Photo",
+    "video": "Video",
+    "document": "Document",
+    "file": "File"
+  },
+  "chatHeader": {
+    "voiceCall": "Voice call",
+    "videoCall": "Video call",
+    "chatInfo": "Chat info",
+    "searchInChat": "Search in chat",
+    "archiveChat": "Archive chat",
+    "blockUser": "Block user",
+    "leaveChat": "Leave chat",
+    "archiving": "Archiving...",
+    "blocking": "Blocking...",
+    "leaving": "Leaving..."
+  },
+  "createChat": {
+    "title": "New Chat",
+    "groupTitle": "New Group",
+    "enterUsername": "Enter username",
+    "groupName": "Group name",
+    "addMembers": "Add members",
+    "create": "Create",
+    "userNotFound": "User not found. This user doesn't exist on the server.",
+    "existingChat": "You already have a chat with this user."
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "Account",
+    "profile": "Profile",
+    "language": "Language",
+    "notifications": "Notifications",
+    "privacy": "Privacy",
+    "help": "Help",
+    "about": "About",
+    "devices": "Devices",
+    "general": "General",
+    "appearance": "Appearance"
+  },
+  "profile": {
+    "displayName": "Display Name",
+    "bio": "About",
+    "changePhoto": "Change Photo",
+    "removePhoto": "Remove Photo"
+  },
+  "language": {
+    "title": "Language",
+    "description": "Choose your preferred language",
+    "english": "English",
+    "russian": "Russian",
+    "german": "German"
+  },
+  "calls": {
+    "voiceCall": "Voice Call",
+    "videoCall": "Video Call",
+    "calling": "Calling...",
+    "ringing": "Ringing...",
+    "incomingCall": "Incoming call",
+    "accept": "Accept",
+    "decline": "Decline",
+    "hangUp": "Hang up",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "cameraOn": "Camera on",
+    "cameraOff": "Camera off",
+    "callEnded": "Call ended",
+    "noAnswer": "No answer",
+    "busy": "Busy"
+  },
+  "notifications": {
+    "newMessage": "New message",
+    "missedCall": "Missed call"
+  },
+  "errors": {
+    "networkError": "Network error. Please check your connection.",
+    "serverError": "Server error. Please try again later.",
+    "unknownError": "An unknown error occurred."
+  },
+  "time": {
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "justNow": "Just now",
+    "minutesAgo": "{{count}} min ago",
+    "hoursAgo": "{{count}} hours ago"
+  },
+  "Organisms": {
+    "RoomCommon": {
+      "changed_room_name": " changed room name"
+    }
+  }
+}

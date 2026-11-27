@@ -1,0 +1,145 @@
+{
+  "common": {
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "confirm": "Подтвердить",
+    "close": "Закрыть",
+    "search": "Поиск",
+    "send": "Отправить",
+    "back": "Назад",
+    "next": "Далее",
+    "done": "Готово",
+    "yes": "Да",
+    "no": "Нет",
+    "ok": "ОК"
+  },
+  "auth": {
+    "login": "Войти",
+    "logout": "Выйти",
+    "register": "Регистрация",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "email": "Эл. почта",
+    "phone": "Номер телефона",
+    "forgotPassword": "Забыли пароль?",
+    "loginError": "Неверное имя пользователя или пароль",
+    "usernameTaken": "Это имя пользователя уже занято",
+    "loginButton": "Войти",
+    "registerButton": "Создать аккаунт",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?"
+  },
+  "sidebar": {
+    "chats": "Чаты",
+    "newChat": "Новый чат",
+    "newGroup": "Новая группа",
+    "search": "Поиск чатов",
+    "noChats": "Пока нет чатов",
+    "startConversation": "Начните общение.",
+    "typing": "печатает..."
+  },
+  "chat": {
+    "typeMessage": "Введите сообщение",
+    "online": "В сети",
+    "offline": "Не в сети",
+    "lastSeen": "Был(а) в сети",
+    "members": "участников",
+    "member": "участник",
+    "tapForInfo": "Нажмите для информации",
+    "voiceMessage": "Голосовое сообщение",
+    "photo": "Фото",
+    "video": "Видео",
+    "document": "Документ",
+    "file": "Файл"
+  },
+  "chatHeader": {
+    "voiceCall": "Голосовой звонок",
+    "videoCall": "Видеозвонок",
+    "chatInfo": "Информация о чате",
+    "searchInChat": "Поиск в чате",
+    "archiveChat": "Архивировать чат",
+    "blockUser": "Заблокировать",
+    "leaveChat": "Покинуть чат",
+    "archiving": "Архивация...",
+    "blocking": "Блокировка...",
+    "leaving": "Выход..."
+  },
+  "createChat": {
+    "title": "Новый чат",
+    "groupTitle": "Новая группа",
+    "enterUsername": "Введите имя пользователя",
+    "groupName": "Название группы",
+    "addMembers": "Добавить участников",
+    "create": "Создать",
+    "userNotFound": "Пользователь не найден. Этого пользователя не существует.",
+    "existingChat": "У вас уже есть чат с этим пользователем."
+  },
+  "settings": {
+    "title": "Настройки",
+    "account": "Аккаунт",
+    "profile": "Профиль",
+    "language": "Язык",
+    "notifications": "Уведомления",
+    "privacy": "Конфиденциальность",
+    "help": "Помощь",
+    "about": "О приложении",
+    "devices": "Устройства",
+    "general": "Общие",
+    "appearance": "Внешний вид"
+  },
+  "profile": {
+    "displayName": "Отображаемое имя",
+    "bio": "О себе",
+    "changePhoto": "Изменить фото",
+    "removePhoto": "Удалить фото"
+  },
+  "language": {
+    "title": "Язык",
+    "description": "Выберите предпочитаемый язык",
+    "english": "Английский",
+    "russian": "Русский",
+    "german": "Немецкий"
+  },
+  "calls": {
+    "voiceCall": "Голосовой звонок",
+    "videoCall": "Видеозвонок",
+    "calling": "Вызов...",
+    "ringing": "Звонок...",
+    "incomingCall": "Входящий звонок",
+    "accept": "Принять",
+    "decline": "Отклонить",
+    "hangUp": "Завершить",
+    "mute": "Выкл. микрофон",
+    "unmute": "Вкл. микрофон",
+    "cameraOn": "Вкл. камеру",
+    "cameraOff": "Выкл. камеру",
+    "callEnded": "Звонок завершён",
+    "noAnswer": "Нет ответа",
+    "busy": "Занято"
+  },
+  "notifications": {
+    "newMessage": "Новое сообщение",
+    "missedCall": "Пропущенный звонок"
+  },
+  "errors": {
+    "networkError": "Ошибка сети. Проверьте подключение.",
+    "serverError": "Ошибка сервера. Попробуйте позже.",
+    "unknownError": "Произошла неизвестная ошибка."
+  },
+  "time": {
+    "today": "Сегодня",
+    "yesterday": "Вчера",
+    "justNow": "Только что",
+    "minutesAgo": "{{count}} мин. назад",
+    "hoursAgo": "{{count}} ч. назад"
+  },
+  "Organisms": {
+    "RoomCommon": {
+      "changed_room_name": " изменил(а) название комнаты"
+    }
+  }
+}

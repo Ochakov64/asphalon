@@ -1,0 +1,14 @@
+# SOCKS5 proxy for the in-app VPN browser.
+# Install: sudo cp microsocks.service /etc/systemd/system/ && sudo systemctl enable --now microsocks
+[Unit]
+Description=microsocks SOCKS5 proxy
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/local/bin/microsocks -i 0.0.0.0 -p 1080 -u asphalon -P CHANGE_ME
+Restart=always
+DynamicUser=yes
+
+[Install]
+WantedBy=multi-user.target

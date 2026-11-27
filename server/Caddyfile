@@ -1,0 +1,13 @@
+# HTTPS certificates are fetched automatically from Let's Encrypt.
+{$MATRIX_DOMAIN} {
+	header /.well-known/matrix/* Access-Control-Allow-Origin *
+	respond /.well-known/matrix/client `{"m.homeserver":{"base_url":"https://{$MATRIX_DOMAIN}"}}`
+	reverse_proxy /_matrix/* synapse:8008
+	reverse_proxy /_synapse/* synapse:8008
+}
+
+{$WEB_DOMAIN} {
+	root * /srv/web
+	try_files {path} /index.html
+	file_server
+}
